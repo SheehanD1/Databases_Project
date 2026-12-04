@@ -115,3 +115,15 @@ avoids repeating their descriptive information in each application.
 Foreign keys ensure applications reference existing companies and statuses.
 
 Company and status dropdowns are populated dynamically from these tables.
+
+### 4. AI Usage
+
+## Tools and Assistance
+I used ChatGPT to help brainstorm the idea of the internship application tracker
+and revise the SQL queries in `server/index.js`. It also helped me plan the
+layout of the demo video.
+
+## Verification and Modifications
+I reviewed the ideas for the tracker and checked the suggested SQL queries before
+using them. I tested the tracker by adding, editing, and deleting applications
+in the browser. I also checked that the filtered report reflected those changes.
